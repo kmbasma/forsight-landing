@@ -1,0 +1,10 @@
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content should take remaining space */
+.App > div:not(.footer) {
+  flex: 1;
+}
