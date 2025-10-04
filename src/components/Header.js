@@ -10,9 +10,9 @@ const Header = () => {
         </div>
         <nav className="nav">
           <div className="nav-links">
-            <a href="#features">Product</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#about">About</a>
+            <a href="/product">Product</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/about">About</a>
           </div>
           <button className="cta-button">Start Free Trial</button>
         </nav>

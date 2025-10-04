@@ -17,20 +17,20 @@ const Footer = () => {
           </div>
           <div className="footer-column">
             <h4>Product</h4>
-            <a href="#">Features</a>
-            <a href="#">Pricing</a>
-            <a href="#">Log in</a>
+            <a href="/features">Features</a>
+            <a href="/pricing">Pricing</a>
+            <a href="/login">Log in</a>
           </div>
           <div className="footer-column">
             <h4>Company</h4>
-            <a href="#">About Us</a>
-            <a href="#">Contact</a>
-            <a href="#">Careers</a>
+            <a href="/about">About Us</a>
+            <a href="/contact">Contact</a>
+            <a href="/careers">Careers</a>
           </div>
           <div className="footer-column">
             <h4>Legal</h4>
-            <a href="#">Terms of Service</a>
-            <a href="#">Privacy Policy</a>
+            <a href="/terms">Terms of Service</a>
+            <a href="/privacy">Privacy Policy</a>
           </div>
         </div>
         <div className="footer-bottom">
